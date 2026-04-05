@@ -11,7 +11,7 @@ public class Main extends Application {
         Scene scene = new Scene(label, 400, 200);
 
         stage.setScene(scene);
-        stage.setTitle("Test");
+        stage.setTitle("Testprojekt");
         stage.show();
     }
 
